@@ -1,24 +1,24 @@
 class Lumux < Formula
   desc "Like tmux, with native Windows support — lightweight, tmux-config-compatible multiplexer"
   homepage "https://github.com/hgaol/lumux"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/hgaol/lumux/releases/download/v0.1.0/lumux-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "61c0188b0a6b8a0a92e7ab4da04339965f54cedb93b28647d189a1008536bd56"
+      url "https://github.com/hgaol/lumux/releases/download/v0.1.1/lumux-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e2773afe0c0b0868479369dc0669409d44746fe61a0cae07e7de7e7a12cd791c"
     end
     on_intel do
-      url "https://github.com/hgaol/lumux/releases/download/v0.1.0/lumux-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fca6cb97d7fcdef79add9abe059746fc667d6b7909bcc07edb49380cbf3506a8"
+      url "https://github.com/hgaol/lumux/releases/download/v0.1.1/lumux-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "9d6427255f0524bd12040fb47b18dec21d0f2bf85c77865c977b022393f169d0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/hgaol/lumux/releases/download/v0.1.0/lumux-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "07c1a7812a55ca774e9197a400ca8f8df71359f133d8db8af4a2d3e8fea33cd9"
+      url "https://github.com/hgaol/lumux/releases/download/v0.1.1/lumux-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3449ceaf5e73753e29a74f0abf1819054e4045a3a144151e7d41df55d50fd7e7"
     end
   end
 
